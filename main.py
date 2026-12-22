@@ -10,6 +10,8 @@ sesudah peak +3.5% turun 1.2%, SL -1.8%, time-stop 60 bar.
 Fallback kausal: bar >= 55 dan trade terlihat < 8, lot kecil $60 tiga
 simbol terkuat 6 bar dibeli lalu dijual reply berikut, diulang sampai
 trade >= 8. Semua keputusan hanya dari bar yang sudah terlihat.
+Dinilai dari rider final 72 bar, bukan skor dev: median rolling-72
++$103,95, P(>90) 0,51, trade minimum 9 (catatan builder 2026-12-22).
 """
 import os
 import statistics
